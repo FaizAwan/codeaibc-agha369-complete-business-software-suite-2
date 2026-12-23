@@ -1,0 +1,12 @@
+{
+  "name": "FabricStore",
+  "category": "FashionAndLifestyle",
+  "specialized_modules": [
+    "Rolls",
+    "Meter/Yard Sales",
+    "Cutting",
+    "Wastage"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

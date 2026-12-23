@@ -1,0 +1,13 @@
+{
+  "name": "WaterPlant",
+  "category": "FoodAndHospitality",
+  "specialized_modules": [
+    "Production",
+    "Bottles",
+    "Routes",
+    "Subscriptions",
+    "Deposits"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

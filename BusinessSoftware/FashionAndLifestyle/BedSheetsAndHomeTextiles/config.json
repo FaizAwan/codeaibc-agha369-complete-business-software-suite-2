@@ -1,0 +1,12 @@
+{
+  "name": "BedSheetsAndHomeTextiles",
+  "category": "FashionAndLifestyle",
+  "specialized_modules": [
+    "Sizes",
+    "Fabrics",
+    "Sets",
+    "Designs"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

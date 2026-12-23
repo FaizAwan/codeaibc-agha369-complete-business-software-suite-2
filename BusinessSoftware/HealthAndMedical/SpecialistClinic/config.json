@@ -1,0 +1,12 @@
+{
+  "name": "SpecialistClinic",
+  "category": "HealthAndMedical",
+  "specialized_modules": [
+    "Specialists",
+    "Departments",
+    "Referrals",
+    "Treatment Plans"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

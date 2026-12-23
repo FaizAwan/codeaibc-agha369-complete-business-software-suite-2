@@ -1,0 +1,13 @@
+{
+  "name": "Builder",
+  "category": "PropertyAndConstruction",
+  "specialized_modules": [
+    "Projects",
+    "Phases",
+    "Materials",
+    "Contractors",
+    "Costing"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

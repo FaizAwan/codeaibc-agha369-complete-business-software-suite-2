@@ -1,0 +1,13 @@
+{
+  "name": "EventPlanning",
+  "category": "TravelAndEvents",
+  "specialized_modules": [
+    "Projects",
+    "Vendors",
+    "Schedules",
+    "Budgets",
+    "Quotations"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

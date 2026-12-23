@@ -1,0 +1,12 @@
+{
+  "name": "CarWash",
+  "category": "RepairAndServices",
+  "specialized_modules": [
+    "Packages",
+    "Vehicles",
+    "Subscriptions",
+    "Loyalty"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

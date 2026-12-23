@@ -1,0 +1,12 @@
+{
+  "name": "TailorShop",
+  "category": "FashionAndLifestyle",
+  "specialized_modules": [
+    "Measurements",
+    "Orders",
+    "Alterations",
+    "Delivery"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

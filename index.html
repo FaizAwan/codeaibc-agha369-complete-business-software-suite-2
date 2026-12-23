@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Complete Business Software Suite — 78 Business Apps</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--text:#17203a;--muted:#667085;--accent:#6d28d9;--accent2:#2563eb;--border:#dde3f0;--ok:#15803d;--bad:#dc2626}
+body.dark{--bg:#0f1220;--card:#1a1e33;--text:#eef1ff;--muted:#9aa3c7;--border:#2c3257;--accent:#a78bfa;--accent2:#60a5fa}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text)}
+header{background:linear-gradient(120deg,#4c1d95,#1d4ed8);color:#fff;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+header h1{margin:0;font-size:22px}header p{margin:4px 0 0;opacity:.9;font-size:13px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button,select,input{font:inherit;padding:8px 12px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--text)}
+button{cursor:pointer}button.primary{background:var(--accent);color:#fff;border-color:transparent}button.danger{color:var(--bad)}
+main{max-width:1200px;margin:0 auto;padding:18px}
+.searchbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.searchbar input{flex:1;min-width:220px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.chip{border-radius:999px}.chip.active{background:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;cursor:pointer;transition:.15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.card h3{margin:0 0 6px;font-size:17px}.card .cat{color:var(--accent2);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.4px}
+.card p{color:var(--muted);font-size:13px;margin:8px 0 0;line-height:1.5}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.tab.active{background:var(--accent);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:16px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}.stat b{font-size:24px;display:block}.stat span{color:var(--muted);font-size:13px}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;margin-bottom:16px}
+form.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}form.row input,form.row select{flex:1;min-width:130px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:9px;border-bottom:1px solid var(--border);text-align:left}
+th{color:var(--muted)}canvas{max-width:100%}
+.modgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.hidden{display:none}.muted{color:var(--muted)}footer{text-align:center;color:var(--muted);padding:24px;font-size:13px}
+@media print{header,.tabs,.controls,button{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1 id="title">Complete Business Software Suite</h1><p id="subtitle">78 business apps — customers, inventory, POS, expenses, reports. Data saves in this browser.</p></div>
+  <div class="controls">
+    <select id="lang"><option value="en">English</option><option value="roman">Roman Urdu</option><option value="ur">اردو</option></select>
+    <button id="themeBtn">🌙 Dark</button>
+  </div>
+</header>
+<main>
+  <section id="launcher">
+    <div class="searchbar"><input id="search" placeholder="Search 78 apps… e.g. Pharmacy, School, Restaurant"></div>
+    <div class="chips" id="cats"></div>
+    <div class="grid" id="appGrid"></div>
+    <p class="muted" id="count"></p>
+  </section>
+  <section id="appView" class="hidden">
+    <button id="backBtn">← All Apps</button>
+    <h2 id="appName" style="margin:12px 0 2px"></h2>
+    <p class="muted" id="appCat" style="margin:0"></p>
+    <div class="tabs" id="tabs"></div>
+    <div id="tabBody"></div>
+  </section>
+</main>
+<footer>TechAgha — Complete Business Software Suite (Web Edition) · Works offline in browser · PKR</footer>
+<script>
+var APPS = [{"name": "Academy", "category": "Education", "modules": ["Courses", "Students", "Schedules", "Fees", "Exams"]}, {"name": "College", "category": "Education", "modules": ["Students", "Departments", "Courses", "Semesters", "Exams"]}, {"name": "ComputerAndITInstitute", "category": "Education", "modules": ["Courses", "Students", "Labs", "Exams", "Certificates"]}, {"name": "DrivingSchool", "category": "Education", "modules": ["Students", "Instructors", "Vehicles", "Lessons", "Fees"]}, {"name": "LanguageCentre", "category": "Education", "modules": ["Courses", "Levels", "Teachers", "Assessments", "Certificates"]}, {"name": "Madrasa", "category": "Education", "modules": ["Students", "Hifz Tracking", "Tajweed", "Attendance", "Fees"]}, {"name": "MontessoriAndPreschool", "category": "Education", "modules": ["Children", "Parents", "Attendance", "Fees", "Pickup"]}, {"name": "OnlineTestCentre", "category": "Education", "modules": ["Question Bank", "MCQs", "Exams", "Grading", "Results"]}, {"name": "School", "category": "Education", "modules": ["Students", "Classes", "Attendance", "Fees", "Exams", "Report Cards"]}, {"name": "TuitionCentre", "category": "Education", "modules": ["Students", "Subjects", "Batches", "Fees", "Tests"]}, {"name": "BedSheetsAndHomeTextiles", "category": "FashionAndLifestyle", "modules": ["Sizes", "Fabrics", "Sets", "Designs"]}, {"name": "Boutique", "category": "FashionAndLifestyle", "modules": ["Designs", "Measurements", "Stitching", "Fitting"]}, {"name": "Cosmetics", "category": "FashionAndLifestyle", "modules": ["Catalog", "Shades", "Expiry", "Brands"]}, {"name": "FabricStore", "category": "FashionAndLifestyle", "modules": ["Rolls", "Meter/Yard Sales", "Cutting", "Wastage"]}, {"name": "Fashion", "category": "FashionAndLifestyle", "modules": ["Collections", "Sizes", "Colors", "Seasons"]}, {"name": "GentsClothing", "category": "FashionAndLifestyle", "modules": ["Categories", "Sizes", "Colors", "Brands"]}, {"name": "Jewellery", "category": "FashionAndLifestyle", "modules": ["Gold/Silver", "Weight", "Karat", "Making Charges", "Valuation"]}, {"name": "LadiesClothing", "category": "FashionAndLifestyle", "modules": ["Collections", "Sizes", "Designs", "Alterations"]}, {"name": "PerfumeAndAttar", "category": "FashionAndLifestyle", "modules": ["Fragrances", "Bottle Sizes", "Refills", "Blending"]}, {"name": "ShoeStore", "category": "FashionAndLifestyle", "modules": ["Sizes", "Brands", "Colors", "Styles"]}, {"name": "TailorShop", "category": "FashionAndLifestyle", "modules": ["Measurements", "Orders", "Alterations", "Delivery"]}, {"name": "Bakery", "category": "FoodAndHospitality", "modules": ["Production", "Recipes", "Batches", "Expiry", "Custom Cakes"]}, {"name": "Catering", "category": "FoodAndHospitality", "modules": ["Events", "Quotations", "Packages", "Guests", "Settlement"]}, {"name": "FastFood", "category": "FoodAndHospitality", "modules": ["Menu", "Recipes", "Kitchen Orders", "Tables/Takeaway", "Delivery", "Combos", "Food Costing"]}, {"name": "FlourMill", "category": "FoodAndHospitality", "modules": ["Wheat", "Milling", "Batches", "Byproducts", "Yield"]}, {"name": "HomeKitchen", "category": "FoodAndHospitality", "modules": ["Products", "Custom Orders", "Scheduling", "Delivery", "Advances"]}, {"name": "PoultryAndDairy", "category": "FoodAndHospitality", "modules": ["Animals/Birds", "Feed", "Eggs/Milk", "Health", "Mortality"]}, {"name": "Restaurant", "category": "FoodAndHospitality", "modules": ["Tables", "Reservations", "Dine-in", "Kitchen", "Waiters", "Split Bills"]}, {"name": "WaterPlant", "category": "FoodAndHospitality", "modules": ["Production", "Bottles", "Routes", "Subscriptions", "Deposits"]}, {"name": "Clinic", "category": "HealthAndMedical", "modules": ["Patients", "Appointments", "Prescriptions", "Billing", "Follow-ups"]}, {"name": "DentalClinic", "category": "HealthAndMedical", "modules": ["Patients", "Tooth Chart", "Treatments", "Appointments"]}, {"name": "DiagnosticLab", "category": "HealthAndMedical", "modules": ["Tests", "Samples", "Results", "Reference Ranges", "Reports"]}, {"name": "DoctorTokenBooking", "category": "HealthAndMedical", "modules": ["Schedules", "Tokens", "Queue", "Waiting List"]}, {"name": "Pharmacy", "category": "HealthAndMedical", "modules": ["Medicines", "Batches", "Expiry", "Prescriptions", "Alerts"]}, {"name": "Physiotherapy", "category": "HealthAndMedical", "modules": ["Assessment", "Sessions", "Packages", "Progress"]}, {"name": "SpecialistClinic", "category": "HealthAndMedical", "modules": ["Specialists", "Departments", "Referrals", "Treatment Plans"]}, {"name": "CallCentre", "category": "OtherBusinesses", "modules": ["Customers", "Call Logs", "Agents", "Campaigns", "Follow-ups"]}, {"name": "CustomBusiness", "category": "OtherBusinesses", "modules": ["Products", "Services", "Customers", "Suppliers", "Accounts"]}, {"name": "DigitalServicesAgency", "category": "OtherBusinesses", "modules": ["Clients", "Projects", "Tasks", "Costing", "Billing"]}, {"name": "Gym", "category": "OtherBusinesses", "modules": ["Memberships", "Plans", "Attendance", "Trainers", "Renewals"]}, {"name": "SalonAndBeautyParlour", "category": "OtherBusinesses", "modules": ["Services", "Appointments", "Staff", "Packages", "Commissions"]}, {"name": "SmallManufacturer", "category": "OtherBusinesses", "modules": ["Raw Materials", "BOM", "Production", "QC", "Costing"]}, {"name": "WelfareTrustAndNGO", "category": "OtherBusinesses", "modules": ["Beneficiaries", "Donors", "Donations", "Projects", "Funds", "Audit"]}, {"name": "Builder", "category": "PropertyAndConstruction", "modules": ["Projects", "Phases", "Materials", "Contractors", "Costing"]}, {"name": "FurnitureShop", "category": "PropertyAndConstruction", "modules": ["Catalog", "Custom Orders", "Production", "Delivery", "Warranty"]}, {"name": "InteriorDesigner", "category": "PropertyAndConstruction", "modules": ["Projects", "Designs", "Quotations", "Milestones", "Approvals"]}, {"name": "MarbleAndTiles", "category": "PropertyAndConstruction", "modules": ["Catalog", "Dimensions", "SqFt Sales", "Batches", "Cutting"]}, {"name": "RealEstateAgency", "category": "PropertyAndConstruction", "modules": ["Listings", "Owners", "Buyers/Tenants", "Visits", "Agreements", "Commissions"]}, {"name": "ACService", "category": "RepairAndServices", "modules": ["Locations", "Models", "Installation", "Maintenance", "Technicians"]}, {"name": "CCTVInstaller", "category": "RepairAndServices", "modules": ["Projects", "Cameras", "DVR/NVR", "Installation", "Contracts"]}, {"name": "CarWash", "category": "RepairAndServices", "modules": ["Packages", "Vehicles", "Subscriptions", "Loyalty"]}, {"name": "CarWorkshop", "category": "RepairAndServices", "modules": ["Vehicles", "Service History", "Repair Orders", "Parts", "Mechanics"]}, {"name": "Electrician", "category": "RepairAndServices", "modules": ["Orders", "Estimates", "Materials", "Inspections"]}, {"name": "LaptopShop", "category": "RepairAndServices", "modules": ["Inventory", "Specs", "Serials", "Warranty"]}, {"name": "Laundry", "category": "RepairAndServices", "modules": ["Garments", "Tickets", "Wash Types", "Delivery"]}, {"name": "MobileRepair", "category": "RepairAndServices", "modules": ["Tickets", "IMEI", "Faults", "Technicians", "Parts", "Status"]}, {"name": "MotorMechanic", "category": "RepairAndServices", "modules": ["Vehicles", "Repair Orders", "Parts", "Mechanics"]}, {"name": "Plumbing", "category": "RepairAndServices", "modules": ["Bookings", "Estimates", "Technicians", "Materials"]}, {"name": "SolarInstaller", "category": "RepairAndServices", "modules": ["Projects", "Capacity", "Panels/Inverters", "Warranty"]}, {"name": "AutoParts", "category": "RetailAndTrade", "modules": ["Compatibility", "Part Numbers", "Brands", "Suppliers"]}, {"name": "ComputerShop", "category": "RetailAndTrade", "modules": ["Components", "Assembly", "Serials", "Warranty"]}, {"name": "EcommerceStore", "category": "RetailAndTrade", "modules": ["Products", "Orders", "Inventory", "Pricing"]}, {"name": "ElectronicsStore", "category": "RetailAndTrade", "modules": ["Specs", "Serials", "Warranty", "Accessories"]}, {"name": "HardwareStore", "category": "RetailAndTrade", "modules": ["Products", "Units", "Bulk Stock", "Barcode"]}, {"name": "MobilePhoneShop", "category": "RetailAndTrade", "modules": ["IMEI", "Specs", "Accessories", "Used Phones", "Warranty"]}, {"name": "OnlineStore", "category": "RetailAndTrade", "modules": ["Catalog", "Orders", "Customers", "Delivery"]}, {"name": "PaintShop", "category": "RetailAndTrade", "modules": ["Brands", "Colors", "Mixing", "Batches", "Tinting"]}, {"name": "Superstore", "category": "RetailAndTrade", "modules": ["Grocery", "Barcode Billing", "Expiry", "Cashiers", "Closing"]}, {"name": "WholesaleDistribution", "category": "RetailAndTrade", "modules": ["Bulk Sales", "Price Levels", "Dealers", "Credit Limits", "Challans", "Commissions"]}, {"name": "CourierService", "category": "TravelAndEvents", "modules": ["Parcels", "Tracking", "Routes", "COD", "Proof of Delivery"]}, {"name": "EventPlanning", "category": "TravelAndEvents", "modules": ["Projects", "Vendors", "Schedules", "Budgets", "Quotations"]}, {"name": "HotelAndGuestHouse", "category": "TravelAndEvents", "modules": ["Rooms", "Reservations", "Check-in/out", "Housekeeping", "Occupancy"]}, {"name": "MarriageHall", "category": "TravelAndEvents", "modules": ["Bookings", "Availability", "Packages", "Catering", "Billing"]}, {"name": "PhotographyStudio", "category": "TravelAndEvents", "modules": ["Sessions", "Bookings", "Packages", "Albums", "Payments"]}, {"name": "RentACar", "category": "TravelAndEvents", "modules": ["Fleet", "Availability", "Agreements", "Payments", "Damage"]}, {"name": "TransportAndShuttle", "category": "TravelAndEvents", "modules": ["Routes", "Vehicles", "Drivers", "Bookings", "Seats"]}, {"name": "TravelAgency", "category": "TravelAndEvents", "modules": ["Clients", "Bookings", "Itineraries", "Tickets", "Refunds"]}, {"name": "UmrahAndHajjAgency", "category": "TravelAndEvents", "modules": ["Pilgrims", "Packages", "Groups", "Hotels", "Visa Docs", "Payments"]}];
+var I18N = {
+ en:{search:'Search 78 apps…',all:'All',back:'← All Apps',dashboard:'Dashboard',customers:'Customers',inventory:'Inventory',pos:'POS / Sales',expenses:'Expenses',reports:'Reports',special:'Specialized Modules',sales:'Total Sales',exp:'Total Expenses',profit:'Profit',cust:'Customers',stock:'Stock Value',add:'Add',save:'Save',edit:'Edit',del:'Delete',name:'Name',phone:'Phone',balance:'Balance (Rs)',sku:'SKU',qty:'Qty',price:'Price (Rs)',cost:'Cost (Rs)',product:'Product',customer:'Customer',total:'Total',date:'Date',title2:'Title',amount:'Amount (Rs)',category:'Category',status:'Status',print:'Print Invoice',apps:'apps',modules:'modules',dark:'🌙 Dark',light:'☀️ Light',recent:'Recent Sales',noData:'No records yet. Add one above.',walkin:'Walk-in',sell:'Sell',actions:'Actions'},
+ roman:{search:'78 apps talash karein…',all:'Sab',back:'← Sab Apps',dashboard:'Dashboard',customers:'Gahak',inventory:'Stock',pos:'POS / Farokht',expenses:'Akhrajaat',reports:'Reports',special:'Khas Modules',sales:'Kul Farokht',exp:'Kul Akhrajaat',profit:'Munafa',cust:'Gahak',stock:'Stock ki Qeemat',add:'Shamil Karein',save:'Save Karein',edit:'Tabdeel',del:'Mitayen',name:'Naam',phone:'Phone',balance:'Balance (Rs)',sku:'SKU',qty:'Tadaad',price:'Qeemat (Rs)',cost:'Laagat (Rs)',product:'Product',customer:'Gahak',total:'Kul',date:'Tareekh',title2:'Unwan',amount:'Raqam (Rs)',category:'Category',status:'Halat',print:'Invoice Print Karein',apps:'apps',modules:'modules',dark:'🌙 Dark',light:'☀️ Light',recent:'Haal ki Farokht',noData:'Abhi koi record nahi. Upar se shamil karein.',walkin:'Walk-in',sell:'Bechen',actions:'Actions'},
+ ur:{search:'78 ایپس تلاش کریں…',all:'تمام',back:'← تمام ایپس',dashboard:'ڈیش بورڈ',customers:'گاہک',inventory:'اسٹاک',pos:'فروخت',expenses:'اخراجات',reports:'رپورٹس',special:'خاص ماڈیولز',sales:'کل فروخت',exp:'کل اخراجات',profit:'منافع',cust:'گاہک',stock:'اسٹاک کی قیمت',add:'شامل کریں',save:'محفوظ کریں',edit:'تبدیل',del:'حذف',name:'نام',phone:'فون',balance:'بیلنس (روپے)',sku:'SKU',qty:'تعداد',price:'قیمت (روپے)',cost:'لاگت (روپے)',product:'پروڈکٹ',customer:'گاہک',total:'کل',date:'تاریخ',title2:'عنوان',amount:'رقم (روپے)',category:'زمرہ',status:'حالت',print:'انوائس پرنٹ کریں',apps:'ایپس',modules:'ماڈیولز',dark:'🌙 ڈارک',light:'☀️ لائٹ',recent:'حالیہ فروخت',noData:'ابھی کوئی ریکارڈ نہیں۔ اوپر سے شامل کریں۔',walkin:'واک اِن',sell:'بیچیں',actions:'اعمال'}
+};
+var lang = localStorage.getItem('cbss_lang') || 'en';
+var theme = localStorage.getItem('cbss_theme') || 'light';
+var currentApp = null, currentTab = 'dashboard', activeCat = 'All', editing = null;
+function t(k){ return (I18N[lang] && I18N[lang][k]) || I18N.en[k] || k; }
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+function money(n){ return 'Rs ' + Number(n||0).toLocaleString('en-PK'); }
+function pretty(n){ return n.replace(/([a-z])([A-Z])/g,'$1 $2').replace(/And/g,'&'); }
+function key(){ return 'cbss_' + currentApp.name; }
+function seed(){ return {customers:[{id:1,name:'Demo Customer',phone:'0300-0000000',balance:0}],
+ inventory:[{id:1,name:'Demo Product',sku:'SKU-1',qty:50,price:500,cost:350},{id:2,name:'Demo Service Item',sku:'SKU-2',qty:20,price:1000,cost:600}],
+ sales:[{id:1,date:new Date().toISOString().slice(0,10),customer:'Demo Customer',product:'Demo Product',qty:2,total:1000}],
+ expenses:[{id:1,date:new Date().toISOString().slice(0,10),title:'Demo Expense',category:'General',amount:300}],
+ modules:{}}; }
+function load(){ try{ var d = JSON.parse(localStorage.getItem(key())); if(d && d.customers) return d; }catch(e){} var s = seed(); save(s); return s; }
+function save(d){ localStorage.setItem(key(), JSON.stringify(d)); }
+function uid(list){ return list.reduce(function(m,x){return Math.max(m,x.id||0);},0)+1; }
+
+/* Launcher */
+function renderCats(){
+  var cats = ['All'].concat(APPS.map(function(a){return a.category;}).filter(function(v,i,a){return a.indexOf(v)===i;}));
+  document.getElementById('cats').innerHTML = cats.map(function(c){
+    return '<button class="chip'+(c===activeCat?' active':'')+'" data-cat="'+esc(c)+'">'+esc(c==='All'?t('all'):pretty(c))+'</button>';
+  }).join('');
+  Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(b){ b.onclick=function(){ activeCat=b.dataset.cat; renderCats(); renderApps(); }; });
+}
+function renderApps(){
+  var q = document.getElementById('search').value.toLowerCase();
+  var list = APPS.filter(function(a){ return (activeCat==='All'||a.category===activeCat) &&
+    (pretty(a.name).toLowerCase().indexOf(q)>-1 || a.modules.join(' ').toLowerCase().indexOf(q)>-1); });
+  document.getElementById('appGrid').innerHTML = list.map(function(a){
+    return '<div class="card" data-app="'+esc(a.name)+'"><div class="cat">'+esc(pretty(a.category))+'</div><h3>'+esc(pretty(a.name))+'</h3><p>'+esc(a.modules.join(' · '))+'</p></div>';
+  }).join('');
+  document.getElementById('count').textContent = list.length + ' / ' + APPS.length + ' ' + t('apps');
+  Array.prototype.forEach.call(document.querySelectorAll('.card'),function(c){ c.onclick=function(){ openApp(c.dataset.app); }; });
+}
+function openApp(name){
+  currentApp = APPS.filter(function(a){return a.name===name;})[0]; currentTab='dashboard'; editing=null;
+  document.getElementById('launcher').classList.add('hidden');
+  document.getElementById('appView').classList.remove('hidden');
+  document.getElementById('appName').textContent = pretty(currentApp.name);
+  document.getElementById('appCat').textContent = pretty(currentApp.category) + ' · ' + currentApp.modules.length + ' ' + t('modules') + ': ' + currentApp.modules.join(', ');
+  renderTabs(); renderTab(); window.scrollTo(0,0);
+}
+function renderTabs(){
+  var tabs = ['dashboard','customers','inventory','pos','expenses','reports','special'];
+  document.getElementById('tabs').innerHTML = tabs.map(function(x){
+    return '<button class="tab'+(x===currentTab?' active':'')+'" data-tab="'+x+'">'+t(x)+'</button>';
+  }).join('');
+  Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(b){ b.onclick=function(){ currentTab=b.dataset.tab; editing=null; renderTabs(); renderTab(); }; });
+}
+function totals(d){
+  var sales = d.sales.reduce(function(s,x){return s+Number(x.total||0);},0);
+  var exp = d.expenses.reduce(function(s,x){return s+Number(x.amount||0);},0);
+  var stock = d.inventory.reduce(function(s,x){return s+Number(x.qty||0)*Number(x.cost||0);},0);
+  return {sales:sales,exp:exp,profit:sales-exp,stock:stock};
+}
+function table(headers, rows){
+  if(!rows.length) return '<p class="muted">'+t('noData')+'</p>';
+  return '<table><tr>'+headers.map(function(h){return '<th>'+esc(h)+'</th>';}).join('')+'</tr>'+rows.join('')+'</table>';
+}
+function actions(kind,id){
+  return '<td><button data-edit="'+kind+':'+id+'">'+t('edit')+'</button> <button class="danger" data-del="'+kind+':'+id+'">'+t('del')+'</button></td>';
+}
+function bindActions(d){
+  Array.prototype.forEach.call(document.querySelectorAll('[data-del]'),function(b){ b.onclick=function(){
+    var p=b.dataset.del.split(':'); d[p[0]]=d[p[0]].filter(function(x){return x.id!=p[1];}); save(d); renderTab(); }; });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-edit]'),function(b){ b.onclick=function(){
+    var p=b.dataset.edit.split(':'); editing={kind:p[0],id:Number(p[1])}; renderTab(); }; });
+}
+function renderTab(){
+  var d = load(), body = document.getElementById('tabBody'), tt = totals(d);
+  if(currentTab==='dashboard'){
+    body.innerHTML = '<div class="stats">'+
+      [[t('sales'),money(tt.sales)],[t('exp'),money(tt.exp)],[t('profit'),money(tt.profit)],[t('cust'),d.customers.length],[t('stock'),money(tt.stock)]]
+      .map(function(s){return '<div class="stat"><span>'+s[0]+'</span><b>'+s[1]+'</b></div>';}).join('')+'</div>'+
+      '<div class="panel"><h3>'+t('reports')+'</h3><canvas id="chart" width="700" height="260"></canvas></div>'+
+      '<div class="panel"><h3>'+t('recent')+'</h3>'+table([t('date'),t('customer'),t('product'),t('qty'),t('total')],
+        d.sales.slice(-8).reverse().map(function(s){return '<tr><td>'+esc(s.date)+'</td><td>'+esc(s.customer)+'</td><td>'+esc(s.product)+'</td><td>'+esc(s.qty)+'</td><td>'+money(s.total)+'</td></tr>';}))+'</div>';
+    drawChart(tt);
+  }
+  else if(currentTab==='customers' || currentTab==='inventory' || currentTab==='expenses'){
+    var kind = currentTab, fields = kind==='customers' ? ['name','phone','balance'] : kind==='inventory' ? ['name','sku','qty','price','cost'] : ['title','category','amount','date'];
+    var labels = {name:t('name'),phone:t('phone'),balance:t('balance'),sku:t('sku'),qty:t('qty'),price:t('price'),cost:t('cost'),title:t('title2'),category:t('category'),amount:t('amount'),date:t('date')};
+    var ed = editing && editing.kind===kind ? d[kind].filter(function(x){return x.id===editing.id;})[0] : null;
+    var form = '<form class="row" id="crudForm">'+fields.map(function(f){
+      var type = (f==='date')?'date':(['balance','qty','price','cost','amount'].indexOf(f)>-1?'number':'text');
+      return '<input name="'+f+'" type="'+type+'" placeholder="'+esc(labels[f])+'" value="'+esc(ed?ed[f]:'')+'" required>';
+    }).join('')+'<button class="primary">'+(ed?t('save'):t('add'))+'</button></form>';
+    var rows = d[kind].map(function(x){
+      return '<tr>'+fields.map(function(f){return '<td>'+esc(['balance','price','cost','amount'].indexOf(f)>-1?money(x[f]):x[f])+'</td>';}).join('')+actions(kind,x.id)+'</tr>';
+    });
+    body.innerHTML = '<div class="panel">'+form+table(fields.map(function(f){return labels[f];}).concat([t('actions')]),rows)+'</div>';
+    document.getElementById('crudForm').onsubmit = function(e){ e.preventDefault();
+      var rec = ed || {id:uid(d[kind])};
+      fields.forEach(function(f){ var v=e.target[f].value; rec[f]=e.target[f].type==='number'?Number(v):v; });
+      if(!ed) d[kind].push(rec); editing=null; save(d); renderTab(); };
+    bindActions(d);
+  }
+  else if(currentTab==='pos'){
+    body.innerHTML = '<div class="panel"><form class="row" id="posForm">'+
+      '<select name="product" required>'+d.inventory.map(function(p){return '<option value="'+p.id+'">'+esc(p.name)+' — '+money(p.price)+' ('+t('qty')+' '+p.qty+')</option>';}).join('')+'</select>'+
+      '<input name="qty" type="number" min="1" value="1" required placeholder="'+t('qty')+'">'+
+      '<select name="customer"><option>'+t('walkin')+'</option>'+d.customers.map(function(c){return '<option>'+esc(c.name)+'</option>';}).join('')+'</select>'+
+      '<button class="primary">'+t('sell')+'</button></form>'+
+      table([t('date'),t('customer'),t('product'),t('qty'),t('total'),t('actions')],
+        d.sales.slice().reverse().map(function(s){return '<tr><td>'+esc(s.date)+'</td><td>'+esc(s.customer)+'</td><td>'+esc(s.product)+'</td><td>'+esc(s.qty)+'</td><td>'+money(s.total)+'</td>'+actions('sales',s.id)+'</tr>';}))+
+      '<p><button id="printBtn">'+t('print')+'</button></p></div>';
+    document.getElementById('posForm').onsubmit = function(e){ e.preventDefault();
+      var p = d.inventory.filter(function(x){return x.id==e.target.product.value;})[0]; if(!p) return;
+      var q = Math.max(1,Number(e.target.qty.value));
+      p.qty = Math.max(0, Number(p.qty)-q);
+      d.sales.push({id:uid(d.sales),date:new Date().toISOString().slice(0,10),customer:e.target.customer.value,product:p.name,qty:q,total:q*Number(p.price)});
+      save(d); renderTab(); };
+    document.getElementById('printBtn').onclick = function(){ printInvoice(d); };
+    bindActions(d);
+  }
+  else if(currentTab==='reports'){
+    body.innerHTML = '<div class="stats">'+[[t('sales'),money(tt.sales)],[t('exp'),money(tt.exp)],[t('profit'),money(tt.profit)],[t('stock'),money(tt.stock)]]
+      .map(function(s){return '<div class="stat"><span>'+s[0]+'</span><b>'+s[1]+'</b></div>';}).join('')+'</div>'+
+      '<div class="panel"><canvas id="chart" width="700" height="300"></canvas></div>'+
+      '<div class="panel"><h3>'+t('customers')+'</h3>'+table([t('name'),t('balance')],
+        d.customers.map(function(c){return '<tr><td>'+esc(c.name)+'</td><td>'+money(c.balance)+'</td></tr>';}))+'</div>';
+    drawChart(tt);
+  }
+  else if(currentTab==='special'){
+    body.innerHTML = '<div class="modgrid">'+currentApp.modules.map(function(m,mi){
+      var recs = (d.modules[m]||[]);
+      return '<div class="panel"><h3>'+esc(m)+'</h3>'+
+        '<form class="row modForm" data-mod="'+esc(m)+'"><input name="title" placeholder="'+t('title2')+'" required>'+
+        '<input name="amount" type="number" placeholder="'+t('amount')+'" value="0">'+
+        '<select name="status"><option>Pending</option><option>In Progress</option><option>Done</option><option>Cancelled</option></select>'+
+        '<button class="primary">'+t('add')+'</button></form>'+
+        table([t('title2'),t('amount'),t('status'),t('actions')],
+          recs.map(function(r){return '<tr><td>'+esc(r.title)+'</td><td>'+money(r.amount)+'</td><td>'+esc(r.status)+'</td><td><button class="danger" data-moddel="'+esc(m)+':'+r.id+'">'+t('del')+'</button></td></tr>';}))+
+        '</div>';
+    }).join('')+'</div>';
+    Array.prototype.forEach.call(document.querySelectorAll('.modForm'),function(f){ f.onsubmit=function(e){ e.preventDefault();
+      var m=f.dataset.mod; d.modules[m]=d.modules[m]||[];
+      d.modules[m].push({id:uid(d.modules[m]),title:f.title.value,amount:Number(f.amount.value),status:f.status.value});
+      save(d); renderTab(); }; });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-moddel]'),function(b){ b.onclick=function(){
+      var i=b.dataset.moddel.lastIndexOf(':'); var m=b.dataset.moddel.slice(0,i), id=b.dataset.moddel.slice(i+1);
+      d.modules[m]=(d.modules[m]||[]).filter(function(x){return x.id!=id;}); save(d); renderTab(); }; });
+  }
+}
+function drawChart(tt){
+  var c=document.getElementById('chart'); if(!c) return; var x=c.getContext('2d');
+  var data=[[t('sales'),tt.sales,'#6d28d9'],[t('exp'),tt.exp,'#dc2626'],[t('profit'),Math.max(0,tt.profit),'#15803d'],[t('stock'),tt.stock,'#2563eb']];
+  var max=Math.max.apply(null,data.map(function(d){return d[1];}).concat([1]));
+  x.clearRect(0,0,c.width,c.height); x.font='14px system-ui';
+  data.forEach(function(d,i){ var h=(c.height-70)*d[1]/max, bx=60+i*160;
+    x.fillStyle=d[2]; x.fillRect(bx,c.height-40-h,90,h);
+    x.fillStyle=getComputedStyle(document.body).color; x.fillText(d[0],bx,c.height-16);
+    x.fillText(money(d[1]),bx,c.height-48-h); });
+}
+function printInvoice(d){
+  var s=d.sales[d.sales.length-1]; if(!s){ alert(t('noData')); return; }
+  var w=window.open('','_blank');
+  w.document.write('<html><head><title>Invoice</title><style>body{font-family:Arial;padding:30px}table{width:100%;border-collapse:collapse}td,th{border:1px solid #ccc;padding:10px}</style></head><body>'+
+   '<h2>'+esc(pretty(currentApp.name))+' — Invoice</h2><p>'+t('date')+': '+esc(s.date)+'<br>'+t('customer')+': '+esc(s.customer)+'</p>'+
+   '<table><tr><th>'+t('product')+'</th><th>'+t('qty')+'</th><th>'+t('total')+'</th></tr><tr><td>'+esc(s.product)+'</td><td>'+esc(s.qty)+'</td><td>'+money(s.total)+'</td></tr></table>'+
+   '<h3>'+t('total')+': '+money(s.total)+'</h3><p>Thank you!</p></body></html>');
+  w.document.close(); w.focus(); w.print();
+}
+function applyLang(){
+  document.documentElement.lang = lang==='ur'?'ur':'en';
+  document.documentElement.dir = lang==='ur'?'rtl':'ltr';
+  document.getElementById('search').placeholder = t('search');
+  document.getElementById('backBtn').textContent = t('back');
+  document.getElementById('themeBtn').textContent = document.body.classList.contains('dark')?t('light'):t('dark');
+  renderCats(); renderApps(); if(currentApp){ renderTabs(); renderTab(); }
+}
+document.getElementById('search').addEventListener('input',renderApps);
+document.getElementById('backBtn').onclick=function(){ currentApp=null;
+  document.getElementById('appView').classList.add('hidden');
+  document.getElementById('launcher').classList.remove('hidden'); renderApps(); };
+document.getElementById('lang').value=lang;
+document.getElementById('lang').onchange=function(){ lang=this.value; localStorage.setItem('cbss_lang',lang); applyLang(); };
+if(theme==='dark') document.body.classList.add('dark');
+document.getElementById('themeBtn').onclick=function(){ document.body.classList.toggle('dark');
+  localStorage.setItem('cbss_theme',document.body.classList.contains('dark')?'dark':'light'); applyLang(); };
+applyLang();
+</script>
+</body>
+</html>

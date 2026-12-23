@@ -1,0 +1,13 @@
+{
+  "name": "PaintShop",
+  "category": "RetailAndTrade",
+  "specialized_modules": [
+    "Brands",
+    "Colors",
+    "Mixing",
+    "Batches",
+    "Tinting"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

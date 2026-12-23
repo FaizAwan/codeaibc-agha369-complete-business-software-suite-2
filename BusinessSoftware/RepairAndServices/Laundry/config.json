@@ -1,0 +1,12 @@
+{
+  "name": "Laundry",
+  "category": "RepairAndServices",
+  "specialized_modules": [
+    "Garments",
+    "Tickets",
+    "Wash Types",
+    "Delivery"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Catering",
+  "category": "FoodAndHospitality",
+  "specialized_modules": [
+    "Events",
+    "Quotations",
+    "Packages",
+    "Guests",
+    "Settlement"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

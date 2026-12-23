@@ -1,0 +1,13 @@
+{
+  "name": "Bakery",
+  "category": "FoodAndHospitality",
+  "specialized_modules": [
+    "Production",
+    "Recipes",
+    "Batches",
+    "Expiry",
+    "Custom Cakes"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

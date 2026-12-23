@@ -1,0 +1,13 @@
+{
+  "name": "FurnitureShop",
+  "category": "PropertyAndConstruction",
+  "specialized_modules": [
+    "Catalog",
+    "Custom Orders",
+    "Production",
+    "Delivery",
+    "Warranty"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "OnlineTestCentre",
+  "category": "Education",
+  "specialized_modules": [
+    "Question Bank",
+    "MCQs",
+    "Exams",
+    "Grading",
+    "Results"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

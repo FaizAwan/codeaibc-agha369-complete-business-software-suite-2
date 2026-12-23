@@ -1,0 +1,13 @@
+{
+  "name": "MontessoriAndPreschool",
+  "category": "Education",
+  "specialized_modules": [
+    "Children",
+    "Parents",
+    "Attendance",
+    "Fees",
+    "Pickup"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

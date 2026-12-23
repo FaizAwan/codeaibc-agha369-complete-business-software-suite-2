@@ -1,0 +1,14 @@
+{
+  "name": "WholesaleDistribution",
+  "category": "RetailAndTrade",
+  "specialized_modules": [
+    "Bulk Sales",
+    "Price Levels",
+    "Dealers",
+    "Credit Limits",
+    "Challans",
+    "Commissions"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "MarriageHall",
+  "category": "TravelAndEvents",
+  "specialized_modules": [
+    "Bookings",
+    "Availability",
+    "Packages",
+    "Catering",
+    "Billing"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

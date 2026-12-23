@@ -1,0 +1,12 @@
+{
+  "name": "Physiotherapy",
+  "category": "HealthAndMedical",
+  "specialized_modules": [
+    "Assessment",
+    "Sessions",
+    "Packages",
+    "Progress"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

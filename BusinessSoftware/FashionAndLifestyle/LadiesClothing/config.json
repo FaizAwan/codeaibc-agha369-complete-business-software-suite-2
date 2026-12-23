@@ -1,0 +1,12 @@
+{
+  "name": "LadiesClothing",
+  "category": "FashionAndLifestyle",
+  "specialized_modules": [
+    "Collections",
+    "Sizes",
+    "Designs",
+    "Alterations"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

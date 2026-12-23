@@ -1,0 +1,13 @@
+{
+  "name": "Jewellery",
+  "category": "FashionAndLifestyle",
+  "specialized_modules": [
+    "Gold/Silver",
+    "Weight",
+    "Karat",
+    "Making Charges",
+    "Valuation"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

@@ -1,0 +1,14 @@
+{
+  "name": "School",
+  "category": "Education",
+  "specialized_modules": [
+    "Students",
+    "Classes",
+    "Attendance",
+    "Fees",
+    "Exams",
+    "Report Cards"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

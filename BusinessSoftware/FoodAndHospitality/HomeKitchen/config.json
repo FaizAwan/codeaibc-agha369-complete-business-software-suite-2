@@ -1,0 +1,13 @@
+{
+  "name": "HomeKitchen",
+  "category": "FoodAndHospitality",
+  "specialized_modules": [
+    "Products",
+    "Custom Orders",
+    "Scheduling",
+    "Delivery",
+    "Advances"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

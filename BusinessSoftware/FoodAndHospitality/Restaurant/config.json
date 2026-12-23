@@ -1,0 +1,14 @@
+{
+  "name": "Restaurant",
+  "category": "FoodAndHospitality",
+  "specialized_modules": [
+    "Tables",
+    "Reservations",
+    "Dine-in",
+    "Kitchen",
+    "Waiters",
+    "Split Bills"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

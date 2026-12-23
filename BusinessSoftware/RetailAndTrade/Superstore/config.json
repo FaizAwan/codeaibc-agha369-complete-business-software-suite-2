@@ -1,0 +1,13 @@
+{
+  "name": "Superstore",
+  "category": "RetailAndTrade",
+  "specialized_modules": [
+    "Grocery",
+    "Barcode Billing",
+    "Expiry",
+    "Cashiers",
+    "Closing"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

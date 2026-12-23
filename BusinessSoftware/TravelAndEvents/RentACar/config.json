@@ -1,0 +1,13 @@
+{
+  "name": "RentACar",
+  "category": "TravelAndEvents",
+  "specialized_modules": [
+    "Fleet",
+    "Availability",
+    "Agreements",
+    "Payments",
+    "Damage"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

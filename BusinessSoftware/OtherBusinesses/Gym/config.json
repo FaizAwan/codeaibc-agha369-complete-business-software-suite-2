@@ -1,0 +1,13 @@
+{
+  "name": "Gym",
+  "category": "OtherBusinesses",
+  "specialized_modules": [
+    "Memberships",
+    "Plans",
+    "Attendance",
+    "Trainers",
+    "Renewals"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

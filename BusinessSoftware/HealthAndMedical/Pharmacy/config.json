@@ -1,0 +1,13 @@
+{
+  "name": "Pharmacy",
+  "category": "HealthAndMedical",
+  "specialized_modules": [
+    "Medicines",
+    "Batches",
+    "Expiry",
+    "Prescriptions",
+    "Alerts"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

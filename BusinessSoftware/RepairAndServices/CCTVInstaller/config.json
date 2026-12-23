@@ -1,0 +1,13 @@
+{
+  "name": "CCTVInstaller",
+  "category": "RepairAndServices",
+  "specialized_modules": [
+    "Projects",
+    "Cameras",
+    "DVR/NVR",
+    "Installation",
+    "Contracts"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ComputerShop",
+  "category": "RetailAndTrade",
+  "specialized_modules": [
+    "Components",
+    "Assembly",
+    "Serials",
+    "Warranty"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

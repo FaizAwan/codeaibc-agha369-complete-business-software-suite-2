@@ -1,0 +1,13 @@
+{
+  "name": "SalonAndBeautyParlour",
+  "category": "OtherBusinesses",
+  "specialized_modules": [
+    "Services",
+    "Appointments",
+    "Staff",
+    "Packages",
+    "Commissions"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

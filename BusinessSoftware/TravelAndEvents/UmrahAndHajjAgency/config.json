@@ -1,0 +1,14 @@
+{
+  "name": "UmrahAndHajjAgency",
+  "category": "TravelAndEvents",
+  "specialized_modules": [
+    "Pilgrims",
+    "Packages",
+    "Groups",
+    "Hotels",
+    "Visa Docs",
+    "Payments"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

@@ -1,0 +1,14 @@
+{
+  "name": "MobileRepair",
+  "category": "RepairAndServices",
+  "specialized_modules": [
+    "Tickets",
+    "IMEI",
+    "Faults",
+    "Technicians",
+    "Parts",
+    "Status"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

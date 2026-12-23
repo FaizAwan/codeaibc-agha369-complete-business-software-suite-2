@@ -1,0 +1,764 @@
+{
+  "FastFood": {
+    "category": "FoodAndHospitality",
+    "modules": [
+      "Menu",
+      "Recipes",
+      "Kitchen Orders",
+      "Tables/Takeaway",
+      "Delivery",
+      "Combos",
+      "Food Costing"
+    ]
+  },
+  "Restaurant": {
+    "category": "FoodAndHospitality",
+    "modules": [
+      "Tables",
+      "Reservations",
+      "Dine-in",
+      "Kitchen",
+      "Waiters",
+      "Split Bills"
+    ]
+  },
+  "HomeKitchen": {
+    "category": "FoodAndHospitality",
+    "modules": [
+      "Products",
+      "Custom Orders",
+      "Scheduling",
+      "Delivery",
+      "Advances"
+    ]
+  },
+  "Bakery": {
+    "category": "FoodAndHospitality",
+    "modules": [
+      "Production",
+      "Recipes",
+      "Batches",
+      "Expiry",
+      "Custom Cakes"
+    ]
+  },
+  "Catering": {
+    "category": "FoodAndHospitality",
+    "modules": [
+      "Events",
+      "Quotations",
+      "Packages",
+      "Guests",
+      "Settlement"
+    ]
+  },
+  "WaterPlant": {
+    "category": "FoodAndHospitality",
+    "modules": [
+      "Production",
+      "Bottles",
+      "Routes",
+      "Subscriptions",
+      "Deposits"
+    ]
+  },
+  "PoultryAndDairy": {
+    "category": "FoodAndHospitality",
+    "modules": [
+      "Animals/Birds",
+      "Feed",
+      "Eggs/Milk",
+      "Health",
+      "Mortality"
+    ]
+  },
+  "FlourMill": {
+    "category": "FoodAndHospitality",
+    "modules": [
+      "Wheat",
+      "Milling",
+      "Batches",
+      "Byproducts",
+      "Yield"
+    ]
+  },
+  "Fashion": {
+    "category": "FashionAndLifestyle",
+    "modules": [
+      "Collections",
+      "Sizes",
+      "Colors",
+      "Seasons"
+    ]
+  },
+  "PerfumeAndAttar": {
+    "category": "FashionAndLifestyle",
+    "modules": [
+      "Fragrances",
+      "Bottle Sizes",
+      "Refills",
+      "Blending"
+    ]
+  },
+  "GentsClothing": {
+    "category": "FashionAndLifestyle",
+    "modules": [
+      "Categories",
+      "Sizes",
+      "Colors",
+      "Brands"
+    ]
+  },
+  "LadiesClothing": {
+    "category": "FashionAndLifestyle",
+    "modules": [
+      "Collections",
+      "Sizes",
+      "Designs",
+      "Alterations"
+    ]
+  },
+  "FabricStore": {
+    "category": "FashionAndLifestyle",
+    "modules": [
+      "Rolls",
+      "Meter/Yard Sales",
+      "Cutting",
+      "Wastage"
+    ]
+  },
+  "Boutique": {
+    "category": "FashionAndLifestyle",
+    "modules": [
+      "Designs",
+      "Measurements",
+      "Stitching",
+      "Fitting"
+    ]
+  },
+  "TailorShop": {
+    "category": "FashionAndLifestyle",
+    "modules": [
+      "Measurements",
+      "Orders",
+      "Alterations",
+      "Delivery"
+    ]
+  },
+  "BedSheetsAndHomeTextiles": {
+    "category": "FashionAndLifestyle",
+    "modules": [
+      "Sizes",
+      "Fabrics",
+      "Sets",
+      "Designs"
+    ]
+  },
+  "ShoeStore": {
+    "category": "FashionAndLifestyle",
+    "modules": [
+      "Sizes",
+      "Brands",
+      "Colors",
+      "Styles"
+    ]
+  },
+  "Cosmetics": {
+    "category": "FashionAndLifestyle",
+    "modules": [
+      "Catalog",
+      "Shades",
+      "Expiry",
+      "Brands"
+    ]
+  },
+  "Jewellery": {
+    "category": "FashionAndLifestyle",
+    "modules": [
+      "Gold/Silver",
+      "Weight",
+      "Karat",
+      "Making Charges",
+      "Valuation"
+    ]
+  },
+  "Clinic": {
+    "category": "HealthAndMedical",
+    "modules": [
+      "Patients",
+      "Appointments",
+      "Prescriptions",
+      "Billing",
+      "Follow-ups"
+    ]
+  },
+  "DoctorTokenBooking": {
+    "category": "HealthAndMedical",
+    "modules": [
+      "Schedules",
+      "Tokens",
+      "Queue",
+      "Waiting List"
+    ]
+  },
+  "SpecialistClinic": {
+    "category": "HealthAndMedical",
+    "modules": [
+      "Specialists",
+      "Departments",
+      "Referrals",
+      "Treatment Plans"
+    ]
+  },
+  "DentalClinic": {
+    "category": "HealthAndMedical",
+    "modules": [
+      "Patients",
+      "Tooth Chart",
+      "Treatments",
+      "Appointments"
+    ]
+  },
+  "Physiotherapy": {
+    "category": "HealthAndMedical",
+    "modules": [
+      "Assessment",
+      "Sessions",
+      "Packages",
+      "Progress"
+    ]
+  },
+  "Pharmacy": {
+    "category": "HealthAndMedical",
+    "modules": [
+      "Medicines",
+      "Batches",
+      "Expiry",
+      "Prescriptions",
+      "Alerts"
+    ]
+  },
+  "DiagnosticLab": {
+    "category": "HealthAndMedical",
+    "modules": [
+      "Tests",
+      "Samples",
+      "Results",
+      "Reference Ranges",
+      "Reports"
+    ]
+  },
+  "School": {
+    "category": "Education",
+    "modules": [
+      "Students",
+      "Classes",
+      "Attendance",
+      "Fees",
+      "Exams",
+      "Report Cards"
+    ]
+  },
+  "MontessoriAndPreschool": {
+    "category": "Education",
+    "modules": [
+      "Children",
+      "Parents",
+      "Attendance",
+      "Fees",
+      "Pickup"
+    ]
+  },
+  "College": {
+    "category": "Education",
+    "modules": [
+      "Students",
+      "Departments",
+      "Courses",
+      "Semesters",
+      "Exams"
+    ]
+  },
+  "Madrasa": {
+    "category": "Education",
+    "modules": [
+      "Students",
+      "Hifz Tracking",
+      "Tajweed",
+      "Attendance",
+      "Fees"
+    ]
+  },
+  "Academy": {
+    "category": "Education",
+    "modules": [
+      "Courses",
+      "Students",
+      "Schedules",
+      "Fees",
+      "Exams"
+    ]
+  },
+  "TuitionCentre": {
+    "category": "Education",
+    "modules": [
+      "Students",
+      "Subjects",
+      "Batches",
+      "Fees",
+      "Tests"
+    ]
+  },
+  "DrivingSchool": {
+    "category": "Education",
+    "modules": [
+      "Students",
+      "Instructors",
+      "Vehicles",
+      "Lessons",
+      "Fees"
+    ]
+  },
+  "OnlineTestCentre": {
+    "category": "Education",
+    "modules": [
+      "Question Bank",
+      "MCQs",
+      "Exams",
+      "Grading",
+      "Results"
+    ]
+  },
+  "ComputerAndITInstitute": {
+    "category": "Education",
+    "modules": [
+      "Courses",
+      "Students",
+      "Labs",
+      "Exams",
+      "Certificates"
+    ]
+  },
+  "LanguageCentre": {
+    "category": "Education",
+    "modules": [
+      "Courses",
+      "Levels",
+      "Teachers",
+      "Assessments",
+      "Certificates"
+    ]
+  },
+  "RealEstateAgency": {
+    "category": "PropertyAndConstruction",
+    "modules": [
+      "Listings",
+      "Owners",
+      "Buyers/Tenants",
+      "Visits",
+      "Agreements",
+      "Commissions"
+    ]
+  },
+  "Builder": {
+    "category": "PropertyAndConstruction",
+    "modules": [
+      "Projects",
+      "Phases",
+      "Materials",
+      "Contractors",
+      "Costing"
+    ]
+  },
+  "InteriorDesigner": {
+    "category": "PropertyAndConstruction",
+    "modules": [
+      "Projects",
+      "Designs",
+      "Quotations",
+      "Milestones",
+      "Approvals"
+    ]
+  },
+  "FurnitureShop": {
+    "category": "PropertyAndConstruction",
+    "modules": [
+      "Catalog",
+      "Custom Orders",
+      "Production",
+      "Delivery",
+      "Warranty"
+    ]
+  },
+  "MarbleAndTiles": {
+    "category": "PropertyAndConstruction",
+    "modules": [
+      "Catalog",
+      "Dimensions",
+      "SqFt Sales",
+      "Batches",
+      "Cutting"
+    ]
+  },
+  "LaptopShop": {
+    "category": "RepairAndServices",
+    "modules": [
+      "Inventory",
+      "Specs",
+      "Serials",
+      "Warranty"
+    ]
+  },
+  "MobileRepair": {
+    "category": "RepairAndServices",
+    "modules": [
+      "Tickets",
+      "IMEI",
+      "Faults",
+      "Technicians",
+      "Parts",
+      "Status"
+    ]
+  },
+  "CarWorkshop": {
+    "category": "RepairAndServices",
+    "modules": [
+      "Vehicles",
+      "Service History",
+      "Repair Orders",
+      "Parts",
+      "Mechanics"
+    ]
+  },
+  "ACService": {
+    "category": "RepairAndServices",
+    "modules": [
+      "Locations",
+      "Models",
+      "Installation",
+      "Maintenance",
+      "Technicians"
+    ]
+  },
+  "Plumbing": {
+    "category": "RepairAndServices",
+    "modules": [
+      "Bookings",
+      "Estimates",
+      "Technicians",
+      "Materials"
+    ]
+  },
+  "Electrician": {
+    "category": "RepairAndServices",
+    "modules": [
+      "Orders",
+      "Estimates",
+      "Materials",
+      "Inspections"
+    ]
+  },
+  "MotorMechanic": {
+    "category": "RepairAndServices",
+    "modules": [
+      "Vehicles",
+      "Repair Orders",
+      "Parts",
+      "Mechanics"
+    ]
+  },
+  "CarWash": {
+    "category": "RepairAndServices",
+    "modules": [
+      "Packages",
+      "Vehicles",
+      "Subscriptions",
+      "Loyalty"
+    ]
+  },
+  "Laundry": {
+    "category": "RepairAndServices",
+    "modules": [
+      "Garments",
+      "Tickets",
+      "Wash Types",
+      "Delivery"
+    ]
+  },
+  "SolarInstaller": {
+    "category": "RepairAndServices",
+    "modules": [
+      "Projects",
+      "Capacity",
+      "Panels/Inverters",
+      "Warranty"
+    ]
+  },
+  "CCTVInstaller": {
+    "category": "RepairAndServices",
+    "modules": [
+      "Projects",
+      "Cameras",
+      "DVR/NVR",
+      "Installation",
+      "Contracts"
+    ]
+  },
+  "OnlineStore": {
+    "category": "RetailAndTrade",
+    "modules": [
+      "Catalog",
+      "Orders",
+      "Customers",
+      "Delivery"
+    ]
+  },
+  "EcommerceStore": {
+    "category": "RetailAndTrade",
+    "modules": [
+      "Products",
+      "Orders",
+      "Inventory",
+      "Pricing"
+    ]
+  },
+  "ElectronicsStore": {
+    "category": "RetailAndTrade",
+    "modules": [
+      "Specs",
+      "Serials",
+      "Warranty",
+      "Accessories"
+    ]
+  },
+  "MobilePhoneShop": {
+    "category": "RetailAndTrade",
+    "modules": [
+      "IMEI",
+      "Specs",
+      "Accessories",
+      "Used Phones",
+      "Warranty"
+    ]
+  },
+  "HardwareStore": {
+    "category": "RetailAndTrade",
+    "modules": [
+      "Products",
+      "Units",
+      "Bulk Stock",
+      "Barcode"
+    ]
+  },
+  "Superstore": {
+    "category": "RetailAndTrade",
+    "modules": [
+      "Grocery",
+      "Barcode Billing",
+      "Expiry",
+      "Cashiers",
+      "Closing"
+    ]
+  },
+  "AutoParts": {
+    "category": "RetailAndTrade",
+    "modules": [
+      "Compatibility",
+      "Part Numbers",
+      "Brands",
+      "Suppliers"
+    ]
+  },
+  "PaintShop": {
+    "category": "RetailAndTrade",
+    "modules": [
+      "Brands",
+      "Colors",
+      "Mixing",
+      "Batches",
+      "Tinting"
+    ]
+  },
+  "ComputerShop": {
+    "category": "RetailAndTrade",
+    "modules": [
+      "Components",
+      "Assembly",
+      "Serials",
+      "Warranty"
+    ]
+  },
+  "WholesaleDistribution": {
+    "category": "RetailAndTrade",
+    "modules": [
+      "Bulk Sales",
+      "Price Levels",
+      "Dealers",
+      "Credit Limits",
+      "Challans",
+      "Commissions"
+    ]
+  },
+  "TransportAndShuttle": {
+    "category": "TravelAndEvents",
+    "modules": [
+      "Routes",
+      "Vehicles",
+      "Drivers",
+      "Bookings",
+      "Seats"
+    ]
+  },
+  "TravelAgency": {
+    "category": "TravelAndEvents",
+    "modules": [
+      "Clients",
+      "Bookings",
+      "Itineraries",
+      "Tickets",
+      "Refunds"
+    ]
+  },
+  "UmrahAndHajjAgency": {
+    "category": "TravelAndEvents",
+    "modules": [
+      "Pilgrims",
+      "Packages",
+      "Groups",
+      "Hotels",
+      "Visa Docs",
+      "Payments"
+    ]
+  },
+  "HotelAndGuestHouse": {
+    "category": "TravelAndEvents",
+    "modules": [
+      "Rooms",
+      "Reservations",
+      "Check-in/out",
+      "Housekeeping",
+      "Occupancy"
+    ]
+  },
+  "RentACar": {
+    "category": "TravelAndEvents",
+    "modules": [
+      "Fleet",
+      "Availability",
+      "Agreements",
+      "Payments",
+      "Damage"
+    ]
+  },
+  "CourierService": {
+    "category": "TravelAndEvents",
+    "modules": [
+      "Parcels",
+      "Tracking",
+      "Routes",
+      "COD",
+      "Proof of Delivery"
+    ]
+  },
+  "MarriageHall": {
+    "category": "TravelAndEvents",
+    "modules": [
+      "Bookings",
+      "Availability",
+      "Packages",
+      "Catering",
+      "Billing"
+    ]
+  },
+  "EventPlanning": {
+    "category": "TravelAndEvents",
+    "modules": [
+      "Projects",
+      "Vendors",
+      "Schedules",
+      "Budgets",
+      "Quotations"
+    ]
+  },
+  "PhotographyStudio": {
+    "category": "TravelAndEvents",
+    "modules": [
+      "Sessions",
+      "Bookings",
+      "Packages",
+      "Albums",
+      "Payments"
+    ]
+  },
+  "DigitalServicesAgency": {
+    "category": "OtherBusinesses",
+    "modules": [
+      "Clients",
+      "Projects",
+      "Tasks",
+      "Costing",
+      "Billing"
+    ]
+  },
+  "CallCentre": {
+    "category": "OtherBusinesses",
+    "modules": [
+      "Customers",
+      "Call Logs",
+      "Agents",
+      "Campaigns",
+      "Follow-ups"
+    ]
+  },
+  "SmallManufacturer": {
+    "category": "OtherBusinesses",
+    "modules": [
+      "Raw Materials",
+      "BOM",
+      "Production",
+      "QC",
+      "Costing"
+    ]
+  },
+  "SalonAndBeautyParlour": {
+    "category": "OtherBusinesses",
+    "modules": [
+      "Services",
+      "Appointments",
+      "Staff",
+      "Packages",
+      "Commissions"
+    ]
+  },
+  "Gym": {
+    "category": "OtherBusinesses",
+    "modules": [
+      "Memberships",
+      "Plans",
+      "Attendance",
+      "Trainers",
+      "Renewals"
+    ]
+  },
+  "WelfareTrustAndNGO": {
+    "category": "OtherBusinesses",
+    "modules": [
+      "Beneficiaries",
+      "Donors",
+      "Donations",
+      "Projects",
+      "Funds",
+      "Audit"
+    ]
+  },
+  "CustomBusiness": {
+    "category": "OtherBusinesses",
+    "modules": [
+      "Products",
+      "Services",
+      "Customers",
+      "Suppliers",
+      "Accounts"
+    ]
+  }
+}

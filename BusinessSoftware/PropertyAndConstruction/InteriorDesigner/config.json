@@ -1,0 +1,13 @@
+{
+  "name": "InteriorDesigner",
+  "category": "PropertyAndConstruction",
+  "specialized_modules": [
+    "Projects",
+    "Designs",
+    "Quotations",
+    "Milestones",
+    "Approvals"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

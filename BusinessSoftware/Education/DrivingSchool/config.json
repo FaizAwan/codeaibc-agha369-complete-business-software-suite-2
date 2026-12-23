@@ -1,0 +1,13 @@
+{
+  "name": "DrivingSchool",
+  "category": "Education",
+  "specialized_modules": [
+    "Students",
+    "Instructors",
+    "Vehicles",
+    "Lessons",
+    "Fees"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

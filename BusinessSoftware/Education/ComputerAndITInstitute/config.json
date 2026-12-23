@@ -1,0 +1,13 @@
+{
+  "name": "ComputerAndITInstitute",
+  "category": "Education",
+  "specialized_modules": [
+    "Courses",
+    "Students",
+    "Labs",
+    "Exams",
+    "Certificates"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

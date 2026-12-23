@@ -1,0 +1,13 @@
+{
+  "name": "SmallManufacturer",
+  "category": "OtherBusinesses",
+  "specialized_modules": [
+    "Raw Materials",
+    "BOM",
+    "Production",
+    "QC",
+    "Costing"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

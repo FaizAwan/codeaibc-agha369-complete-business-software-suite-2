@@ -1,0 +1,12 @@
+{
+  "name": "GentsClothing",
+  "category": "FashionAndLifestyle",
+  "specialized_modules": [
+    "Categories",
+    "Sizes",
+    "Colors",
+    "Brands"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

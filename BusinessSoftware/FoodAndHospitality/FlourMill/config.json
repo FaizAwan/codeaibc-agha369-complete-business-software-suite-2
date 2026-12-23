@@ -1,0 +1,13 @@
+{
+  "name": "FlourMill",
+  "category": "FoodAndHospitality",
+  "specialized_modules": [
+    "Wheat",
+    "Milling",
+    "Batches",
+    "Byproducts",
+    "Yield"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

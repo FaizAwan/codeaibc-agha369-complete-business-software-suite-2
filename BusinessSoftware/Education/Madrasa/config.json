@@ -1,0 +1,13 @@
+{
+  "name": "Madrasa",
+  "category": "Education",
+  "specialized_modules": [
+    "Students",
+    "Hifz Tracking",
+    "Tajweed",
+    "Attendance",
+    "Fees"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

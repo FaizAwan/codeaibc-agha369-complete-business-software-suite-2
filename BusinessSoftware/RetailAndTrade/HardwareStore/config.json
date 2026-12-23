@@ -1,0 +1,12 @@
+{
+  "name": "HardwareStore",
+  "category": "RetailAndTrade",
+  "specialized_modules": [
+    "Products",
+    "Units",
+    "Bulk Stock",
+    "Barcode"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

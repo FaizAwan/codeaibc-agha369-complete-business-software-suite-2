@@ -1,0 +1,13 @@
+{
+  "name": "TravelAgency",
+  "category": "TravelAndEvents",
+  "specialized_modules": [
+    "Clients",
+    "Bookings",
+    "Itineraries",
+    "Tickets",
+    "Refunds"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

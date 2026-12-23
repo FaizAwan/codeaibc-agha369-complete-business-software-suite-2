@@ -1,0 +1,13 @@
+{
+  "name": "MobilePhoneShop",
+  "category": "RetailAndTrade",
+  "specialized_modules": [
+    "IMEI",
+    "Specs",
+    "Accessories",
+    "Used Phones",
+    "Warranty"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

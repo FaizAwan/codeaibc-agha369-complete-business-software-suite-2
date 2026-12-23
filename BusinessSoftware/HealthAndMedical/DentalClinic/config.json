@@ -1,0 +1,12 @@
+{
+  "name": "DentalClinic",
+  "category": "HealthAndMedical",
+  "specialized_modules": [
+    "Patients",
+    "Tooth Chart",
+    "Treatments",
+    "Appointments"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

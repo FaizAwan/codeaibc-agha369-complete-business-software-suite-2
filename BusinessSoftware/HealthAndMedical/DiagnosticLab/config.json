@@ -1,0 +1,13 @@
+{
+  "name": "DiagnosticLab",
+  "category": "HealthAndMedical",
+  "specialized_modules": [
+    "Tests",
+    "Samples",
+    "Results",
+    "Reference Ranges",
+    "Reports"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cosmetics",
+  "category": "FashionAndLifestyle",
+  "specialized_modules": [
+    "Catalog",
+    "Shades",
+    "Expiry",
+    "Brands"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

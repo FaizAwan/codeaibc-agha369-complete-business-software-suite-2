@@ -1,0 +1,12 @@
+{
+  "name": "SolarInstaller",
+  "category": "RepairAndServices",
+  "specialized_modules": [
+    "Projects",
+    "Capacity",
+    "Panels/Inverters",
+    "Warranty"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "DigitalServicesAgency",
+  "category": "OtherBusinesses",
+  "specialized_modules": [
+    "Clients",
+    "Projects",
+    "Tasks",
+    "Costing",
+    "Billing"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "TuitionCentre",
+  "category": "Education",
+  "specialized_modules": [
+    "Students",
+    "Subjects",
+    "Batches",
+    "Fees",
+    "Tests"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

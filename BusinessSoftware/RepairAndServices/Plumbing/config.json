@@ -1,0 +1,12 @@
+{
+  "name": "Plumbing",
+  "category": "RepairAndServices",
+  "specialized_modules": [
+    "Bookings",
+    "Estimates",
+    "Technicians",
+    "Materials"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

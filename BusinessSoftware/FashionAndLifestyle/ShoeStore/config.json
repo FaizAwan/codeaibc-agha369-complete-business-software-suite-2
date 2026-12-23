@@ -1,0 +1,12 @@
+{
+  "name": "ShoeStore",
+  "category": "FashionAndLifestyle",
+  "specialized_modules": [
+    "Sizes",
+    "Brands",
+    "Colors",
+    "Styles"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

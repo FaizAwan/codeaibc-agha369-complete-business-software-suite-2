@@ -1,0 +1,13 @@
+{
+  "name": "CarWorkshop",
+  "category": "RepairAndServices",
+  "specialized_modules": [
+    "Vehicles",
+    "Service History",
+    "Repair Orders",
+    "Parts",
+    "Mechanics"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

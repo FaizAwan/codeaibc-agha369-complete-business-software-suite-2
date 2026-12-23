@@ -1,0 +1,13 @@
+{
+  "name": "CustomBusiness",
+  "category": "OtherBusinesses",
+  "specialized_modules": [
+    "Products",
+    "Services",
+    "Customers",
+    "Suppliers",
+    "Accounts"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

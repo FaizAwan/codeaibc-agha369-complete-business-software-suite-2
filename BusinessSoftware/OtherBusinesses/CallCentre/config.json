@@ -1,0 +1,13 @@
+{
+  "name": "CallCentre",
+  "category": "OtherBusinesses",
+  "specialized_modules": [
+    "Customers",
+    "Call Logs",
+    "Agents",
+    "Campaigns",
+    "Follow-ups"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

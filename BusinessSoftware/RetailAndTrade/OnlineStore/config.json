@@ -1,0 +1,12 @@
+{
+  "name": "OnlineStore",
+  "category": "RetailAndTrade",
+  "specialized_modules": [
+    "Catalog",
+    "Orders",
+    "Customers",
+    "Delivery"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

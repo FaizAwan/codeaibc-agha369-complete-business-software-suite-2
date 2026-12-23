@@ -1,0 +1,13 @@
+{
+  "name": "Academy",
+  "category": "Education",
+  "specialized_modules": [
+    "Courses",
+    "Students",
+    "Schedules",
+    "Fees",
+    "Exams"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

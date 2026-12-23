@@ -1,0 +1,12 @@
+{
+  "name": "Electrician",
+  "category": "RepairAndServices",
+  "specialized_modules": [
+    "Orders",
+    "Estimates",
+    "Materials",
+    "Inspections"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

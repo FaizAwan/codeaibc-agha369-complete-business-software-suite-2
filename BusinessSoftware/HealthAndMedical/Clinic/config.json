@@ -1,0 +1,13 @@
+{
+  "name": "Clinic",
+  "category": "HealthAndMedical",
+  "specialized_modules": [
+    "Patients",
+    "Appointments",
+    "Prescriptions",
+    "Billing",
+    "Follow-ups"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

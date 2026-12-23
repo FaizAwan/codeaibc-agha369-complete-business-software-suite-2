@@ -1,0 +1,12 @@
+{
+  "name": "Boutique",
+  "category": "FashionAndLifestyle",
+  "specialized_modules": [
+    "Designs",
+    "Measurements",
+    "Stitching",
+    "Fitting"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

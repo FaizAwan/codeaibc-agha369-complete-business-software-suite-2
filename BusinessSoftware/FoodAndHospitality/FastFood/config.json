@@ -1,0 +1,15 @@
+{
+  "name": "FastFood",
+  "category": "FoodAndHospitality",
+  "specialized_modules": [
+    "Menu",
+    "Recipes",
+    "Kitchen Orders",
+    "Tables/Takeaway",
+    "Delivery",
+    "Combos",
+    "Food Costing"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

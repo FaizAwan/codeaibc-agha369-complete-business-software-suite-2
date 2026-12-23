@@ -1,0 +1,13 @@
+{
+  "name": "PoultryAndDairy",
+  "category": "FoodAndHospitality",
+  "specialized_modules": [
+    "Animals/Birds",
+    "Feed",
+    "Eggs/Milk",
+    "Health",
+    "Mortality"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

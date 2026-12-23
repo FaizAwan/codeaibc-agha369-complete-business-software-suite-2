@@ -1,0 +1,13 @@
+{
+  "name": "PhotographyStudio",
+  "category": "TravelAndEvents",
+  "specialized_modules": [
+    "Sessions",
+    "Bookings",
+    "Packages",
+    "Albums",
+    "Payments"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

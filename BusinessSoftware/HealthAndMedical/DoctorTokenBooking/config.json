@@ -1,0 +1,12 @@
+{
+  "name": "DoctorTokenBooking",
+  "category": "HealthAndMedical",
+  "specialized_modules": [
+    "Schedules",
+    "Tokens",
+    "Queue",
+    "Waiting List"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

@@ -1,0 +1,4 @@
+# Runtime: Python 3.10+ standard library ONLY (sqlite3, tkinter) - fully offline.
+# Build-time only (on Windows, to make the .exe):
+#   pyinstaller>=6.0
+# Optional, not required: PySide6, reportlab, openpyxl, matplotlib

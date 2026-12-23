@@ -1,0 +1,13 @@
+{
+  "name": "LanguageCentre",
+  "category": "Education",
+  "specialized_modules": [
+    "Courses",
+    "Levels",
+    "Teachers",
+    "Assessments",
+    "Certificates"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

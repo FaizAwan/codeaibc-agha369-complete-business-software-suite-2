@@ -1,0 +1,13 @@
+{
+  "name": "ACService",
+  "category": "RepairAndServices",
+  "specialized_modules": [
+    "Locations",
+    "Models",
+    "Installation",
+    "Maintenance",
+    "Technicians"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

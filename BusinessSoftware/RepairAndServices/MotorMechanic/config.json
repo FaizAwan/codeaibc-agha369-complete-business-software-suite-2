@@ -1,0 +1,12 @@
+{
+  "name": "MotorMechanic",
+  "category": "RepairAndServices",
+  "specialized_modules": [
+    "Vehicles",
+    "Repair Orders",
+    "Parts",
+    "Mechanics"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

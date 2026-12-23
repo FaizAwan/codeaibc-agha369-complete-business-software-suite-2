@@ -1,0 +1,12 @@
+{
+  "name": "EcommerceStore",
+  "category": "RetailAndTrade",
+  "specialized_modules": [
+    "Products",
+    "Orders",
+    "Inventory",
+    "Pricing"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

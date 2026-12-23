@@ -1,0 +1,13 @@
+{
+  "name": "HotelAndGuestHouse",
+  "category": "TravelAndEvents",
+  "specialized_modules": [
+    "Rooms",
+    "Reservations",
+    "Check-in/out",
+    "Housekeeping",
+    "Occupancy"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

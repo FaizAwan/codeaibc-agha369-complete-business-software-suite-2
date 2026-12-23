@@ -1,0 +1,14 @@
+{
+  "name": "WelfareTrustAndNGO",
+  "category": "OtherBusinesses",
+  "specialized_modules": [
+    "Beneficiaries",
+    "Donors",
+    "Donations",
+    "Projects",
+    "Funds",
+    "Audit"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

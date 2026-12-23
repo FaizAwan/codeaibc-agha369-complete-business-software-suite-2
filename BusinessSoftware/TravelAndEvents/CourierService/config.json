@@ -1,0 +1,13 @@
+{
+  "name": "CourierService",
+  "category": "TravelAndEvents",
+  "specialized_modules": [
+    "Parcels",
+    "Tracking",
+    "Routes",
+    "COD",
+    "Proof of Delivery"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

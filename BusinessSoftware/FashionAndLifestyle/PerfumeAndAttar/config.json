@@ -1,0 +1,12 @@
+{
+  "name": "PerfumeAndAttar",
+  "category": "FashionAndLifestyle",
+  "specialized_modules": [
+    "Fragrances",
+    "Bottle Sizes",
+    "Refills",
+    "Blending"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

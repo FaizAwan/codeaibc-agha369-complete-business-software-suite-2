@@ -1,0 +1,12 @@
+{
+  "name": "LaptopShop",
+  "category": "RepairAndServices",
+  "specialized_modules": [
+    "Inventory",
+    "Specs",
+    "Serials",
+    "Warranty"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "MarbleAndTiles",
+  "category": "PropertyAndConstruction",
+  "specialized_modules": [
+    "Catalog",
+    "Dimensions",
+    "SqFt Sales",
+    "Batches",
+    "Cutting"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

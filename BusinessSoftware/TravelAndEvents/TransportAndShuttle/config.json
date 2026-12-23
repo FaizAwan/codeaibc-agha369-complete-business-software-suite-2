@@ -1,0 +1,13 @@
+{
+  "name": "TransportAndShuttle",
+  "category": "TravelAndEvents",
+  "specialized_modules": [
+    "Routes",
+    "Vehicles",
+    "Drivers",
+    "Bookings",
+    "Seats"
+  ],
+  "currency": "PKR",
+  "offline": true
+}

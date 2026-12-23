@@ -1,0 +1,14 @@
+{
+  "name": "RealEstateAgency",
+  "category": "PropertyAndConstruction",
+  "specialized_modules": [
+    "Listings",
+    "Owners",
+    "Buyers/Tenants",
+    "Visits",
+    "Agreements",
+    "Commissions"
+  ],
+  "currency": "PKR",
+  "offline": true
+}
