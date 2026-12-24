@@ -81,3 +81,76 @@ function init(){
 }
 if(document.readyState!=="loading")setTimeout(init,50);else document.addEventListener("DOMContentLoaded",function(){setTimeout(init,50);});
 })();
+
+/* Customer entry gate (security): every business app click first asks for
+   customer name, email, WhatsApp and address; the app opens only after a
+   valid entry. Details are saved in this browser and prefilled next time,
+   but entry/confirmation is required on every app click. */
+(function(){"use strict";
+var bypass=false,pendingCard=null,overlay=null;
+function saved(){try{return JSON.parse(localStorage.getItem("cbs-customer")||"{}");}catch(e){return {};}}
+function build(){
+  overlay=document.createElement("div");overlay.id="gateOverlay";overlay.hidden=true;
+  overlay.innerHTML='<div class="gate-card" role="dialog" aria-modal="true" aria-labelledby="gateTitle">'
+    +'<button type="button" class="gate-close" aria-label="Close">✕</button>'
+    +'<div class="gate-badge">🔐</div>'
+    +'<h2 id="gateTitle">Customer Entry</h2>'
+    +'<p class="gate-sub"></p>'
+    +'<form id="gateForm" novalidate>'
+    +'<label>👤 Customer Name *<input name="name" required minlength="2" autocomplete="name" placeholder="e.g. Ahmed Khan"></label>'
+    +'<label>✉️ Email *<input name="email" type="email" required autocomplete="email" placeholder="e.g. ahmed@example.com"></label>'
+    +'<label>💬 WhatsApp Number *<input name="whatsapp" type="tel" required pattern="[0-9+()\- ]{10,16}" autocomplete="tel" placeholder="e.g. 0300 1234567"></label>'
+    +'<label>📍 Address *<textarea name="address" required minlength="8" rows="2" autocomplete="street-address" placeholder="Shop / street, city"></textarea></label>'
+    +'<p class="gate-error" role="alert" hidden></p>'
+    +'<button type="submit" class="gate-enter">✔ Save &amp; Enter App</button>'
+    +'<button type="button" class="gate-cancel">Cancel</button>'
+    +'<p class="gate-note">🔒 Security entry — your details stay saved in this browser only.</p>'
+    +'</form></div>';
+  document.body.appendChild(overlay);
+  overlay.querySelector(".gate-close").addEventListener("click",close);
+  overlay.querySelector(".gate-cancel").addEventListener("click",close);
+  overlay.addEventListener("click",function(ev){if(ev.target===overlay)close();});
+  document.addEventListener("keydown",function(ev){if(ev.key==="Escape"&&!overlay.hidden)close();});
+  overlay.querySelector("#gateForm").addEventListener("submit",function(ev){
+    ev.preventDefault();
+    var f=ev.target,err=overlay.querySelector(".gate-error");
+    var data={name:f.name.value.trim(),email:f.email.value.trim(),whatsapp:f.whatsapp.value.trim(),address:f.address.value.trim()};
+    var msg="";
+    if(data.name.length<2)msg="Please enter the customer name.";
+    else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email))msg="Please enter a valid email address.";
+    else if(data.whatsapp.replace(/[^0-9]/g,"").length<10)msg="Please enter a valid WhatsApp number (at least 10 digits).";
+    else if(data.address.length<8)msg="Please enter the full address.";
+    if(msg){err.textContent="⚠️ "+msg;err.hidden=false;return;}
+    err.hidden=true;
+    var app=pendingCard&&pendingCard.querySelector("h3")?pendingCard.querySelector("h3").textContent.trim():"App";
+    try{
+      localStorage.setItem("cbs-customer",JSON.stringify(data));
+      var entries=JSON.parse(localStorage.getItem("cbs-customer-entries")||"[]");
+      entries.push(Object.assign({},data,{app:app,at:new Date().toISOString()}));
+      localStorage.setItem("cbs-customer-entries",JSON.stringify(entries.slice(-200)));
+    }catch(e){}
+    var card=pendingCard;close();
+    if(card){bypass=true;card.click();setTimeout(function(){bypass=false;},300);}
+  });
+}
+function open(card){
+  if(!overlay)build();
+  pendingCard=card;
+  var h=card.querySelector("h3"),app=h?h.textContent.trim():"App";
+  overlay.querySelector("#gateTitle").textContent="🔐 Customer Entry — "+app;
+  overlay.querySelector(".gate-sub").textContent="Pehle customer ki details enter karen, phir "+app+" khulega. / Enter customer details first, then the app will open.";
+  var s=saved(),f=overlay.querySelector("#gateForm");
+  f.name.value=s.name||"";f.email.value=s.email||"";f.whatsapp.value=s.whatsapp||"";f.address.value=s.address||"";
+  overlay.querySelector(".gate-error").hidden=true;
+  overlay.hidden=false;document.body.style.overflow="hidden";
+  setTimeout(function(){(f.name.value?f.querySelector(".gate-enter"):f.name).focus();},60);
+}
+function close(){if(overlay)overlay.hidden=true;document.body.style.overflow="";pendingCard=null;}
+document.addEventListener("click",function(ev){
+  if(bypass)return;
+  var card=ev.target.closest?ev.target.closest(".card"):null;
+  if(!card)return;
+  ev.preventDefault();ev.stopPropagation();ev.stopImmediatePropagation();
+  open(card);
+},true);
+})();

@@ -359,3 +359,89 @@ def run_gui(engine, config, specialized=None):
         refresh_dash(); list_cust(); list_inv(); list_emp(); show_tb()
     build()
     root.mainloop()
+
+
+# --- Customer entry gate (security) ---------------------------------------
+# Before entering any of the 78 apps, the customer must enter name, email,
+# WhatsApp number and address. Saved in the app database and prefilled next
+# time, but confirmation is required on every entry. Rich GUI unchanged.
+_run_gui_rich = run_gui
+
+def _customer_entry_gate(engine, config):
+    import json as _json, re as _re
+    import tkinter as tk
+    from tkinter import ttk, messagebox
+    accent = CATEGORY_ACCENTS.get(config.get("category", ""), "#2563eb")
+    try:
+        saved = _json.loads(engine.db.get_setting("customer_entry", "{}") or "{}")
+    except Exception:
+        saved = {}
+    result = {"ok": False}
+    win = tk.Tk()
+    win.title(f"Customer Entry — {config['name']}")
+    win.geometry("500x600"); win.minsize(440, 540); win.configure(bg="#0a1122")
+    win.resizable(False, False)
+    style = ttk.Style(win)
+    try: style.theme_use("clam")
+    except Exception: pass
+    style.configure(".", background="#0a1122", foreground="#eef4ff", font=FONTS["body"])
+    style.configure("TLabel", background="#0a1122", foreground="#eef4ff", font=FONTS["bold"])
+    style.configure("TEntry", fieldbackground="#16213d", foreground="#eef4ff",
+                    padding=(10, 8), insertcolor="#eef4ff")
+    style.configure("TButton", background=accent, foreground="#ffffff",
+                    font=("Segoe UI", 11, "bold"), padding=(16, 11), borderwidth=0)
+    style.map("TButton", background=[("active", "#7c3aed")])
+    tk.Frame(win, bg=accent, height=6).pack(fill="x")
+    body = tk.Frame(win, bg="#0a1122"); body.pack(fill="both", expand=True, padx=34, pady=24)
+    tk.Label(body, text="🔐", bg=accent, fg="#ffffff", font=("Segoe UI", 24, "bold"),
+             width=3, pady=6).pack(anchor="w")
+    tk.Label(body, text=f"Customer Entry — {config['name']}", bg="#0a1122", fg="#ffffff",
+             font=("Segoe UI", 16, "bold")).pack(anchor="w", pady=(14, 4))
+    tk.Label(body, text="Pehle customer ki details enter karen, phir app khulega.\n"
+                        "Enter customer details first, then the app will open.",
+             bg="#0a1122", fg="#9db1d6", font=FONTS["subtitle"], justify="left").pack(anchor="w", pady=(0, 16))
+    vars_ = {}
+    for key, label, hint in (("name", "👤 Customer Name *", "e.g. Ahmed Khan"),
+                             ("email", "✉️ Email *", "e.g. ahmed@example.com"),
+                             ("whatsapp", "💬 WhatsApp Number *", "e.g. 0300 1234567"),
+                             ("address", "📍 Address *", "Shop / street, city")):
+        ttk.Label(body, text=label).pack(anchor="w", pady=(8, 3))
+        var = tk.StringVar(value=saved.get(key, "")); vars_[key] = var
+        entry = ttk.Entry(body, textvariable=var, font=("Segoe UI", 11))
+        entry.pack(fill="x")
+        if key == "name": first = entry
+    error = tk.Label(body, text="", bg="#0a1122", fg="#fca5a5", font=FONTS["bold"], wraplength=420)
+    error.pack(anchor="w", pady=(12, 2))
+    def submit():
+        data = {k: v.get().strip() for k, v in vars_.items()}
+        msg = ""
+        if len(data["name"]) < 2: msg = "Please enter the customer name."
+        elif not _re.match(r"^[^\s@]+@[^\s@]+\.[^\s@]+$", data["email"]):
+            msg = "Please enter a valid email address."
+        elif len(_re.sub(r"[^0-9]", "", data["whatsapp"])) < 10:
+            msg = "Please enter a valid WhatsApp number (at least 10 digits)."
+        elif len(data["address"]) < 8: msg = "Please enter the full address."
+        if msg:
+            error.configure(text="⚠️ " + msg); return
+        try:
+            engine.db.set_setting("customer_entry", _json.dumps(data))
+            entries = _json.loads(engine.db.get_setting("customer_entries", "[]") or "[]")
+            entries.append({**data, "app": config["name"],
+                            "at": datetime.datetime.now().isoformat(timespec="seconds")})
+            engine.db.set_setting("customer_entries", _json.dumps(entries[-200:]))
+        except Exception:
+            pass
+        result["ok"] = True; win.destroy()
+    ttk.Button(body, text="✔  Save & Enter App", command=submit).pack(fill="x", pady=(10, 8))
+    ttk.Button(body, text="Cancel", command=win.destroy).pack(fill="x")
+    tk.Label(body, text="🔒 Security entry — details stay saved on this computer only.",
+             bg="#0a1122", fg="#7c8db0", font=FONTS["subtitle"]).pack(pady=(14, 0))
+    win.bind("<Return>", lambda _e: submit())
+    win.bind("<Escape>", lambda _e: win.destroy())
+    first.focus_set()
+    win.mainloop()
+    return result["ok"]
+
+def run_gui(engine, config, specialized=None):
+    if _customer_entry_gate(engine, config):
+        _run_gui_rich(engine, config, specialized)
