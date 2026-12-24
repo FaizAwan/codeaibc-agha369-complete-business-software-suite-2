@@ -211,3 +211,6 @@
 
   showUserChip();
 })();
+
+/* Keep the whole card reachable on short screens */
+(function(){var s=document.createElement('style');s.textContent='#authGate{align-items:flex-start}#authGate .card{margin:auto}';document.head.appendChild(s);})();
